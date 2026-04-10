@@ -1,0 +1,176 @@
+{
+  "appName": "SpellMaster Kids",
+  "level": "Movers",
+  "topics": [
+    {
+      "id": "animals",
+      "topic": "Animals",
+      "icon": "🐾",
+      "words": [
+        { "word": "dog", "ipa": "/dɒɡ/", "meaning": "con chó", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=dog" },
+        { "word": "cat", "ipa": "/kæt/", "meaning": "con mèo", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=cat" },
+        { "word": "lion", "ipa": "/ˈlaɪən/", "meaning": "sư tử", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=lion" },
+        { "word": "tiger", "ipa": "/ˈtaɪɡə/", "meaning": "hổ", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=tiger" },
+        { "word": "elephant", "ipa": "/ˈelɪfənt/", "meaning": "con voi", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=elephant" },
+        { "word": "monkey", "ipa": "/ˈmʌŋki/", "meaning": "con khỉ", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=monkey" },
+        { "word": "rabbit", "ipa": "/ˈræbɪt/", "meaning": "con thỏ", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=rabbit" },
+        { "word": "giraffe", "ipa": "/dʒɪˈrɑːf/", "meaning": "hươu cao cổ", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=giraffe" },
+        { "word": "bear", "ipa": "/beə/", "meaning": "con gấu", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=bear" },
+        { "word": "zebra", "ipa": "/ˈziːbrə/", "meaning": "ngựa vằn", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=zebra" }
+      ]
+    },
+    {
+      "id": "food",
+      "topic": "Food",
+      "icon": "🍎",
+      "words": [
+        { "word": "apple", "ipa": "/ˈæpl/", "meaning": "táo", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=apple" },
+        { "word": "banana", "ipa": "/bəˈnɑːnə/", "meaning": "chuối", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=banana" },
+        { "word": "rice", "ipa": "/raɪs/", "meaning": "cơm", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=rice" },
+        { "word": "bread", "ipa": "/bred/", "meaning": "bánh mì", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=bread" },
+        { "word": "milk", "ipa": "/mɪlk/", "meaning": "sữa", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=milk" },
+        { "word": "water", "ipa": "/ˈwɔːtə/", "meaning": "nước", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=water" },
+        { "word": "juice", "ipa": "/dʒuːs/", "meaning": "nước ép", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=juice" },
+        { "word": "egg", "ipa": "/eɡ/", "meaning": "trứng", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=egg" },
+        { "word": "chicken", "ipa": "/ˈtʃɪkɪn/", "meaning": "gà", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=chicken" },
+        { "word": "cake", "ipa": "/keɪk/", "meaning": "bánh ngọt", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=cake" }
+      ]
+    },
+    {
+      "id": "school",
+      "topic": "School",
+      "icon": "🎒",
+      "words": [
+        { "word": "book", "ipa": "/bʊk/", "meaning": "sách", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=book" },
+        { "word": "pen", "ipa": "/pen/", "meaning": "bút", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=pen" },
+        { "word": "pencil", "ipa": "/ˈpensl/", "meaning": "bút chì", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=pencil" },
+        { "word": "eraser", "ipa": "/ɪˈreɪzə/", "meaning": "tẩy", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=eraser" },
+        { "word": "ruler", "ipa": "/ˈruːlə/", "meaning": "thước kẻ", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=ruler" },
+        { "word": "desk", "ipa": "/desk/", "meaning": "bàn học", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=desk" },
+        { "word": "chair", "ipa": "/tʃeə/", "meaning": "ghế", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=chair" },
+        { "word": "board", "ipa": "/bɔːd/", "meaning": "bảng", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=board" },
+        { "word": "notebook", "ipa": "/ˈnəʊtbʊk/", "meaning": "vở", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=notebook" },
+        { "word": "teacher", "ipa": "/ˈtiːtʃə/", "meaning": "giáo viên", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=teacher" }
+      ]
+    },
+    {
+      "id": "family",
+      "topic": "Family",
+      "icon": "👨‍👩‍👧‍👦",
+      "words": [
+        { "word": "mother", "ipa": "/ˈmʌðə/", "meaning": "mẹ", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=mother" },
+        { "word": "father", "ipa": "/ˈfɑːðə/", "meaning": "bố", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=father" },
+        { "word": "brother", "ipa": "/ˈbrʌðə/", "meaning": "anh/em trai", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=brother" },
+        { "word": "sister", "ipa": "/ˈsɪstə/", "meaning": "chị/em gái", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=sister" },
+        { "word": "grandmother", "ipa": "/ˈɡrænmʌðə/", "meaning": "bà", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=grandmother" },
+        { "word": "grandfather", "ipa": "/ˈɡrænfɑːðə/", "meaning": "ông", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=grandfather" },
+        { "word": "baby", "ipa": "/ˈbeɪbi/", "meaning": "em bé", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=baby" },
+        { "word": "uncle", "ipa": "/ˈʌŋkl/", "meaning": "chú/bác", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=uncle" },
+        { "word": "aunt", "ipa": "/ɑːnt/", "meaning": "cô/dì", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=aunt" },
+        { "word": "cousin", "ipa": "/ˈkʌzn/", "meaning": "anh chị em họ", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=cousin" }
+      ]
+    },
+    {
+      "id": "clothes",
+      "topic": "Clothes",
+      "icon": "👕",
+      "words": [
+        { "word": "shirt", "ipa": "/ʃɜːt/", "meaning": "áo sơ mi", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=shirt" },
+        { "word": "T-shirt", "ipa": "/ˈtiːʃɜːt/", "meaning": "áo thun", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=T-shirt" },
+        { "word": "dress", "ipa": "/dres/", "meaning": "váy", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=dress" },
+        { "word": "skirt", "ipa": "/skɜːt/", "meaning": "chân váy", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=skirt" },
+        { "word": "trousers", "ipa": "/ˈtraʊzəz/", "meaning": "quần dài", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=trousers" },
+        { "word": "shorts", "ipa": "/ʃɔːts/", "meaning": "quần short", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=shorts" },
+        { "word": "jacket", "ipa": "/ˈdʒækɪt/", "meaning": "áo khoác", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=jacket" },
+        { "word": "shoes", "ipa": "/ʃuːz/", "meaning": "giày", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=shoes" },
+        { "word": "socks", "ipa": "/sɒks/", "meaning": "tất", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=socks" },
+        { "word": "hat", "ipa": "/hæt/", "meaning": "mũ", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=hat" }
+      ]
+    },
+    {
+      "id": "colors",
+      "topic": "Colors",
+      "icon": "🎨",
+      "words": [
+        { "word": "red", "ipa": "/red/", "meaning": "màu đỏ", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=red" },
+        { "word": "blue", "ipa": "/bluː/", "meaning": "màu xanh dương", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=blue" },
+        { "word": "green", "ipa": "/ɡriːn/", "meaning": "màu xanh lá", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=green" },
+        { "word": "yellow", "ipa": "/ˈjeləʊ/", "meaning": "màu vàng", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=yellow" },
+        { "word": "black", "ipa": "/blæk/", "meaning": "màu đen", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=black" },
+        { "word": "white", "ipa": "/waɪt/", "meaning": "màu trắng", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=white" },
+        { "word": "orange", "ipa": "/ˈɒrɪndʒ/", "meaning": "màu cam", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=orange" },
+        { "word": "pink", "ipa": "/pɪŋk/", "meaning": "màu hồng", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=pink" },
+        { "word": "purple", "ipa": "/ˈpɜːpl/", "meaning": "màu tím", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=purple" },
+        { "word": "brown", "ipa": "/braʊn/", "meaning": "màu nâu", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=brown" }
+      ]
+    },
+    {
+      "id": "body",
+      "topic": "Body Parts",
+      "icon": "👤",
+      "words": [
+        { "word": "head", "ipa": "/hed/", "meaning": "đầu", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=head" },
+        { "word": "eye", "ipa": "/aɪ/", "meaning": "mắt", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=eye" },
+        { "word": "ear", "ipa": "/ɪə/", "meaning": "tai", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=ear" },
+        { "word": "nose", "ipa": "/nəʊz/", "meaning": "mũi", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=nose" },
+        { "word": "mouth", "ipa": "/maʊθ/", "meaning": "miệng", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=mouth" },
+        { "word": "hand", "ipa": "/hænd/", "meaning": "tay", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=hand" },
+        { "word": "arm", "ipa": "/ɑːm/", "meaning": "cánh tay", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=arm" },
+        { "word": "leg", "ipa": "/leɡ/", "meaning": "chân", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=leg" },
+        { "word": "foot", "ipa": "/fʊt/", "meaning": "bàn chân", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=foot" },
+        { "word": "hair", "ipa": "/heə/", "meaning": "tóc", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=hair" }
+      ]
+    },
+    {
+      "id": "weather",
+      "topic": "Weather",
+      "icon": "☀️",
+      "words": [
+        { "word": "sunny", "ipa": "/ˈsʌni/", "meaning": "nắng", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=sunny" },
+        { "word": "rainy", "ipa": "/ˈreɪni/", "meaning": "mưa", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=rainy" },
+        { "word": "cloudy", "ipa": "/ˈklaʊdi/", "meaning": "nhiều mây", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=cloudy" },
+        { "word": "windy", "ipa": "/ˈwɪndi/", "meaning": "có gió", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=windy" },
+        { "word": "hot", "ipa": "/hɒt/", "meaning": "nóng", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=hot" },
+        { "word": "cold", "ipa": "/kəʊld/", "meaning": "lạnh", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=cold" },
+        { "word": "foggy", "ipa": "/ˈfɒɡi/", "meaning": "sương mù", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=foggy" },
+        { "word": "storm", "ipa": "/stɔːm/", "meaning": "bão", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=storm" },
+        { "word": "snowy", "ipa": "/ˈsnəʊi/", "meaning": "có tuyết", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=snowy" },
+        { "word": "warm", "ipa": "/wɔːm/", "meaning": "ấm", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=warm" }
+      ]
+    },
+    {
+      "id": "transport",
+      "topic": "Transport",
+      "icon": "🚗",
+      "words": [
+        { "word": "car", "ipa": "/kɑː/", "meaning": "ô tô", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=car" },
+        { "word": "bus", "ipa": "/bʌs/", "meaning": "xe buýt", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=bus" },
+        { "word": "bike", "ipa": "/baɪk/", "meaning": "xe đạp", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=bike" },
+        { "word": "train", "ipa": "/treɪn/", "meaning": "tàu hỏa", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=train" },
+        { "word": "plane", "ipa": "/pleɪn/", "meaning": "máy bay", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=plane" },
+        { "word": "boat", "ipa": "/bəʊt/", "meaning": "thuyền", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=boat" },
+        { "word": "motorbike", "ipa": "/ˈməʊtərbaɪk/", "meaning": "xe máy", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=motorbike" },
+        { "word": "taxi", "ipa": "/ˈtæksi/", "meaning": "taxi", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=taxi" },
+        { "word": "ship", "ipa": "/ʃɪp/", "meaning": "tàu", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=ship" },
+        { "word": "helicopter", "ipa": "/ˈhelɪkɒptə/", "meaning": "trực thăng", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=helicopter" }
+      ]
+    },
+    {
+      "id": "hobbies",
+      "topic": "Hobbies",
+      "icon": "🎮",
+      "words": [
+        { "word": "reading", "ipa": "/ˈriːdɪŋ/", "meaning": "đọc sách", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=reading" },
+        { "word": "writing", "ipa": "/ˈraɪtɪŋ/", "meaning": "viết", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=writing" },
+        { "word": "drawing", "ipa": "/ˈdrɔːɪŋ/", "meaning": "vẽ", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=drawing" },
+        { "word": "singing", "ipa": "/ˈsɪŋɪŋ/", "meaning": "hát", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=singing" },
+        { "word": "dancing", "ipa": "/ˈdɑːnsɪŋ/", "meaning": "nhảy", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=dancing" },
+        { "word": "swimming", "ipa": "/ˈswɪmɪŋ/", "meaning": "bơi", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=swimming" },
+        { "word": "cycling", "ipa": "/ˈsaɪklɪŋ/", "meaning": "đạp xe", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=cycling" },
+        { "word": "football", "ipa": "/ˈfʊtbɔːl/", "meaning": "bóng đá", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=football" },
+        { "word": "basketball", "ipa": "/ˈbɑːskɪtbɔːl/", "meaning": "bóng rổ", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=basketball" },
+        { "word": "gaming", "ipa": "/ˈɡeɪmɪŋ/", "meaning": "chơi game", "audio": "https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=gaming" }
+      ]
+    }
+  ]
+}
